@@ -31,3 +31,11 @@ Muốn điều khiển quạt và ổ cắm thì cần mạch chạy firmware WL
 Đọc `HUONG-DAN.txt` trong file zip trước khi nạp.
 
 > ⚠️ Mạch relay dùng điện lưới, ngắt điện trước khi đấu dây. Thiết bị không có mật khẩu điều khiển, đừng mở ra internet.
+> > **⚠️ Lưu ý cho người dùng WLH TV 2.1 và 2.2**
+> Hai bản này chưa có tự cập nhật. Vui lòng tải `wlh-tv.apk` mới nhất
+> ở mục [Releases](https://github.com/prodmacaron25-maker/wlh-app/releases/latest)
+> và cài đè một lần (không cần gỡ app cũ, dữ liệu được giữ nguyên).
+> Từ bản 2.3, app TV tự cập nhật được.
+>
+> **Note for WLH TV 2.1 / 2.2 users:** these versions cannot self-update.
+> Please install the latest `wlh-tv.apk` manually once. No need to uninstall.
